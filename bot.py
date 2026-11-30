@@ -163,7 +163,7 @@ BOT_USERNAME        = "RECLITTLESINGHAMBOT"
 GDRIVE_SA_JSON      = _environ.get("GDRIVE_SA_JSON",      "")
 GDRIVE_FOLDER_ID    = _environ.get("GDRIVE_FOLDER_ID",    "")
 GOOGLE_CLIENT_ID = "1031593100053-dnhnbmqdjudjaplo10ur24lkhe7sqndh.apps.googleusercontent.com"
-GOOGLE_CLIENT_SECRET = "G"
+GOOGLE_CLIENT_SECRET = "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"
 
 # ---------------------------------------------------------------------------
 
