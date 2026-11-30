@@ -319,7 +319,7 @@ CHANNELS_FILE    = join(DATA_DIRECTORY, "channels.json")
 # Static hidden-URL channel map — only the display names are ever shown to
 # users; the underlying stream URL is looked up server-side and passed
 # straight to FFmpeg. Never expose these values in any reply text.
-CHANNEL_PLAYLIST_URL = "https://raw.githubusercontent.com/Live-Anime-Cartoon-bot/CompressBot/refs/heads/main/m3u"
+CHANNEL_PLAYLIST_URL = "https://raw.githubusercontent.com/Little-Singham/CompressBot/refs/heads/main/m3u"
 
 # Runtime playlist cache. The playlist is fetched when /channel is opened, so
 # channel names/URLs can be changed without restarting the bot.
@@ -1985,7 +1985,7 @@ def _build_vf_and_codec(setup: dict) -> tuple[list[str], list[str], bool]:
         "480": "854:480", "576": "1024:576", "640": "1138:640",
         "720": "1280:720", "1080": "1920:1080",
     }
-    target = target_map.get(quality, "854:480")
+    target = target_map.get(quality, "1280:720")
     if wm_on and wm_preset == "Watermark 1" and not custom_scale and not preserve_source_resolution:
         # Watermark 1: exact 16:9 output, no crop.
         # Complete source frame is retained by direct scaling.
@@ -7661,13 +7661,7 @@ async def verify_cmd(client: Client, message: Message):
 
     await message.reply_text(
         "🔐 **Verification Required**\n"
-        "━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
         f"Aage bot ka istemal karne aur **+Rec {next_rec + bonus}** ka quota unlock karne ke\n"
-        "liye neeche diye gaye **Click to Verify** button par click karein.\n\n"
-        "Verification process complete karke isi link se bot par wapas aayein.\n"
-        "Jab tak verification complete nahi hota, aapko yahi same link milega.\n\n"
-        "⚠️ _Yeh link sirf aapke liye hai — dusron ko share mat karein._\n"
-        "━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n"
         f"🆓 Remaining verifications today: **{v_left}** / {DEFAULT_VERIFY_LEFT}"
         f"{shrink_note}",
         reply_markup=kb,
