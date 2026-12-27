@@ -150,15 +150,15 @@ DEFAULT_FILENAME    = "Little Singham"
 DEFAULT_REC_DURATION = "01:00:00"
 BRAND_TITLE         = "𝗟𝗜𝗧𝗧𝗟𝗘 𝗦𝗜𝗡𝗚𝗛𝗔𝗠 𝗥𝗘𝗖 𝗕𝗢𝗧"
 TIMEZONE = "Asia/Kolkata"
-SUPPORT_USERNAME    = "LS_Owner_bot"
-SUPPORT_CHANNEL     = "LS_Owner_bot"
+SUPPORT_USERNAME    = "LittlesinghamMovie_Bot"
+SUPPORT_CHANNEL     = "LittlesinghamMovie_Bot"
 GROUP_CHAT_ID       = "3726271113"
 # Official group used for Telegram Anonymous Admin authorization.
 OFFICIAL_ANONYMOUS_GROUP_ID = -1003726271113
 GROUP_INVITE_LINK   = "https://t.me/+ww77CDQwoigzYjk1"
 SHORTENER_API_LINK = "https://shrinkme.io/api"
 SHRINKME_API_KEY    =  "9503d9bf87c90aa9e0aab35d4dec7d1ce24c0a23"
-BOT_USERNAME        = "RECLITTLESINGHAMBOT"
+BOT_USERNAME        = "LittlesinghamMovie_Bot"
 
 GDRIVE_SA_JSON      = _environ.get("GDRIVE_SA_JSON",      "")
 GDRIVE_FOLDER_ID    = _environ.get("GDRIVE_FOLDER_ID",    "")
